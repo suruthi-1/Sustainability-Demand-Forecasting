@@ -1,7 +1,7 @@
 # Sustainability Demand Forecasting – Drammen Buildings
 
 <p align="center">
-  <img src="docs/sustainability-banner.png"
+  <img src="sustainability-banner.png"
        alt="Sustainability Demand Forecasting"
        width="100%">
 </p>
