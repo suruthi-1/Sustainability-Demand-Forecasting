@@ -1,5 +1,11 @@
 # Sustainability Demand Forecasting – Drammen Buildings
 
+<p align="center">
+  <img src="docs/sustainability-banner.png"
+       alt="Sustainability Demand Forecasting"
+       width="100%">
+</p>
+
 Forecast the next 13 weeks of electricity demand across 45 public buildings in Drammen, Norway. Compare forecasting models using rolling-origin backtesting, select the best-performing model for each segment, and turn forecasts into practical energy and emissions reduction priorities.
 
 ## Project Overview
