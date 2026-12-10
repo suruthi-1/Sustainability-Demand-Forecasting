@@ -162,14 +162,25 @@ Sustainability-Demand-Forecasting/
 │       └── weekly_segment
 │
 └── outputs/
-    ├── backtest_results
-    ├── forecast_all
-    ├── metrics
-    ├── nested_cv
+    ├── backtest_results/
+    ├── forecast_all/
+    ├── metrics/
+    ├── nested_cv/
     ├── planning_memo.md
-    ├── planning_table
+    ├── planning_table/
     ├── summary.json
-    └── temp_sensitivity
+    ├── temp_sensitivity/
+    │
+    └── images/
+        ├── 01_dashboard.png
+        ├── 02_forecast_analysis.png
+        ├── 03_trend_and_seasonality.png
+        ├── 04_forecast_engine.png
+        ├── 05_3d_digital_twin.png
+        ├── 06_energy_simulation.png
+        ├── 07_planning_table_part1.png
+        ├── 08_planning_table_part2.png
+        └── 09_planning_memo.png
 ```
 
 *Note: The file extensions of the processed and output spreadsheet files are omitted here because they were not visible in the supplied folder listing.*
