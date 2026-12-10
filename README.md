@@ -282,6 +282,20 @@ This project's original source code is licensed under the **MIT License**.
 
 You are free to use, modify and distribute the original project code under the terms of that license.
 
+##  Project Visualizations
+
+The following images showcase the application dashboard, forecasting models, energy analysis, simulations and planning outputs
+
+![Dashboard](outputs/images/01_dashboard.png)
+![Forecast Analysis](outputs/images/02_forecast_analysis.png)
+![Trend and Seasonality](outputs/images/03_trend_and_seasonality.png)
+![Forecast Engine](outputs/images/04_forecast_engine.png)
+![3D Digital Twin](outputs/images/05_3d_digital_twin.png)
+![Energy Simulation](outputs/images/06_energy_simulation.png)
+![Planning Table Part 1](outputs/images/07_planning_table_part1.png)
+![Planning Table Part 2](outputs/images/08_planning_table_part2.png)
+![Planning Memo](outputs/images/09_planning_memo.png)
+
 ### Dataset
 
 The COFACTOR Drammen dataset is distributed under the **Creative Commons Attribution 4.0 International (CC BY 4.0)** license.
