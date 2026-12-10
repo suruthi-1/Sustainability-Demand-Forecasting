@@ -159,7 +159,7 @@ Sustainability-Demand-Forecasting/
 │       ├── weekly_building
 │       └── weekly_segment
 │
-└── outputs/
+└── output/
     ├── backtest_results/
     ├── forecast_all/
     ├── metrics/
