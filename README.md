@@ -154,8 +154,7 @@ Sustainability-Demand-Forecasting/
 │   ├── raw/
 │   │   └── Cofactor_Drammen_Buildings_45_v3.zip
 │   │
-│   └── processed/
-│       ├── quality_report
+│   └── ├── quality_report
 │       ├── weekly_building
 │       └── weekly_segment
 │
