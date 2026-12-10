@@ -1,9 +1,7 @@
 # Sustainability Demand Forecasting – Drammen Buildings
 
 <p align="center">
-  <img src="sustainability-banner.png"
-       alt="Sustainability Demand Forecasting"
-       width="100%">
+  <img src="sustainability-banner.png" alt="Sustainability Demand Forecasting" width="100%">
 </p>
 
 Forecast the next 13 weeks of electricity demand across 45 public buildings in Drammen, Norway. Compare forecasting models using rolling-origin backtesting, select the best-performing model for each segment, and turn forecasts into practical energy and emissions reduction priorities.
@@ -99,7 +97,7 @@ The Streamlit application provides:
 
 ## Project Evaluation
 
-The following are the project targets. Actual results must be reported after validating the generated outputs.
+The following are the project targets. Actual results should be reported after validating the generated outputs.
 
 | Evaluation criterion | Target | Actual result |
 |---|---:|---:|
@@ -274,6 +272,46 @@ Buildings 6413 and 6428 are identified for exclusion in the project specificatio
 - Scikit-learn
 - Prophet (optional)
 
+## Project Visualizations
+
+The following images showcase the application dashboard, forecasting models, energy analysis, simulations and planning outputs.
+
+### Dashboard
+
+![Dashboard](output/images/01_dashboard.png)
+
+### Forecast Analysis
+
+![Forecast Analysis](output/images/02_forecast_analysis.png)
+
+### Trend and Seasonality
+
+![Trend and Seasonality](output/images/03_trend_and_seasonality.png)
+
+### Forecast Engine
+
+![Forecast Engine](output/images/04_forecast_engine.png)
+
+### 3D Digital Twin
+
+![3D Digital Twin](output/images/05_3d_digital_twin.png)
+
+### Energy Simulation
+
+![Energy Simulation](output/images/06_energy_simulation.png)
+
+### Planning Table – Part 1
+
+![Planning Table Part 1](output/images/07_planning_table_part1.png)
+
+### Planning Table – Part 2
+
+![Planning Table Part 2](output/images/08_planning_table_part2.png)
+
+### Planning Memo
+
+![Planning Memo](output/images/09_planning_memo.png)
+
 ## License
 
 ### Source Code
@@ -281,20 +319,6 @@ Buildings 6413 and 6428 are identified for exclusion in the project specificatio
 This project's original source code is licensed under the **MIT License**.
 
 You are free to use, modify and distribute the original project code under the terms of that license.
-
-##  Project Visualizations
-
-The following images showcase the application dashboard, forecasting models, energy analysis, simulations and planning outputs
-
-![Dashboard](output/images/01_dashboard.png)
-![Forecast Analysis](output/images/02_forecast_analysis.png)
-![Trend and Seasonality](output/images/03_trend_and_seasonality.png)
-![Forecast Engine](output/images/04_forecast_engine.png)
-![3D Digital Twin](output/images/05_3d_digital_twin.png)
-![Energy Simulation](output/images/06_energy_simulation.png)
-![Planning Table Part 1](output/images/07_planning_table_part1.png)
-![Planning Table Part 2](output/images/08_planning_table_part2.png)
-![Planning Memo](output/images/09_planning_memo.png)
 
 ### Dataset
 
@@ -304,6 +328,7 @@ Dataset attribution must be retained when using or redistributing the data. The 
 
 - MIT License: https://opensource.org/license/mit
 - Creative Commons Attribution 4.0: https://creativecommons.org/licenses/by/4.0/
+- Dataset source: https://zenodo.org/records/14752397
 
 ## Project Objective
 
