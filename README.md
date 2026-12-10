@@ -287,7 +287,7 @@ You are free to use, modify and distribute the original project code under the t
 The following images showcase the application dashboard, forecasting models, energy analysis, simulations and planning outputs
 
 ![Dashboard](outputs/images/01_dashboard.png)
-![Forecast Analysis](outputs/images/02_forecast_analysis.png)
+![Forecast Analysis](output/images/02_forecast_analysis.png)
 ![Trend and Seasonality](outputs/images/03_trend_and_seasonality.png)
 ![Forecast Engine](outputs/images/04_forecast_engine.png)
 ![3D Digital Twin](outputs/images/05_3d_digital_twin.png)
