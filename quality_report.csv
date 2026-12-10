@@ -1,0 +1,46 @@
+building_id,category,floor_area_m2,weeks,raw_missing_hours,imputed_weeks,imputed_share,outlier_weeks_flagged,excluded_from_scoring,notes
+6396,Kdg,437,218,11,0,0.0,1,False,High ventilation loads for the past years due to radon issues.
+6397,Sch,3376,208,48,2,0.01,0,False,Solar panels installed in 2021.
+6398,Kdg,569,208,24,1,0.005,6,False,
+6399,Nsh,2000,216,11,0,0.0,0,False,"Solar panels installed in 2022, but new meter for energy production is not registered."
+6400,Sch,3958,218,256,7,0.032,0,False,
+6402,Kdg,188,218,12,0,0.0,0,False,
+6404,Sch,6570,208,0,0,0.0,0,False,New ventilation system in 2018
+6405,Kdg,501,218,11,0,0.0,0,False,Changed ventilation system with heat recovery since 2019
+6406,Kdg,497,218,12,0,0.0,1,False,
+6407,Kdg,771,208,24,1,0.005,0,False,
+6408,Sch,5273,218,159,4,0.018,0,False,
+6409,Kdg,1095,208,0,0,0.0,0,False,Renovated and expanded in 2010
+6410,Nsh,3327,216,11,0,0.0,0,False,Renovated/expanded in 2009
+6411,Off,8424,219,13,0,0.0,0,False,
+6412,Nsh,4214,208,72,2,0.01,0,False,Renovated/expanded in 2001. Changes in the use of the buildings and electric boiler after 2018.
+6413,Sch,5086,208,16128,97,0.466,0,True,
+6414,Sch,1807,218,15,0,0.0,0,False,
+6415,Kdg,258,218,35,1,0.005,0,False,Changed ventilation system with heat recovery since 2019
+6416,Sch,8513,218,15,0,0.0,0,False,New building built after 2018.
+6417,Nsh,2609,216,11,0,0.0,0,False,New ventilation system with heat recovery 2019
+6418,Sch,4616,218,15,0,0.0,0,False,New ventilation system with heat recovery 2019
+6419,Kdg,363,218,35,1,0.005,0,False,Renovated in 2010
+6420,Sch,6290,208,0,0,0.0,0,False,
+6421,Kdg,1429,218,12,0,0.0,0,False,
+6422,Kdg,462,218,11,0,0.0,1,False,Closed in 2022
+6423,Nsh,3250,216,59,1,0.005,0,False,Renovated in 2001. Closed in 2022
+6424,Sch,5293,218,279,5,0.023,0,False,Errors in HP meter.
+6425,Kdg,740,218,12,0,0.0,0,False,
+6426,Kdg,206,208,120,5,0.024,0,False,Closed in 2022
+6428,Kdg,535,218,4044,62,0.284,0,True,Renovated/expanded in 2004
+6429,Kdg,1396,218,12,0,0.0,0,False,Renovated/expanded in 2010
+6431,Sch,3006,218,15,0,0.0,0,False,New building built after 2018.
+6432,Sch,5273,218,14,0,0.0,0,False,
+6433,Kdg,864,208,168,2,0.01,0,False,
+6434,Kdg,707,208,0,0,0.0,0,False,New ventilation system with heat recovery 2019
+6436,Nsh,6774,216,0,0,0.0,0,False,New ventilation system with heat recovery 2019
+6437,Kdg,576,208,0,0,0.0,4,False,
+6438,Sch,6323,218,15,0,0.0,1,False,
+6439,Kdg,1144,218,12,0,0.0,0,False,
+6440,Sch,3062,218,15,0,0.0,0,False,
+6441,Off,1510,219,13,0,0.0,0,False,
+6442,Nsh,4997,216,516,6,0.028,0,False,"Solar panels installed in 2022, but new meter for energy production is not registered. Might be errors in heat pump measurements."
+6443,Kdg,472,218,11,0,0.0,7,False,
+6444,Sch,4006,208,0,0,0.0,0,False,Renovated/expanded in 2007
+6445,Sch,5585,218,134,4,0.018,0,False,
