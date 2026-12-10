@@ -1,0 +1,49 @@
+segment,level,cv_mape,snaive_mape_52w,beats_cv,cv_models
+6396,building,20.610155225535216,20.063853582333838,False,"ETS, Seasonal naive"
+6397,building,37.181103695729384,31.539475991216886,False,"ETS, Pooled ML (all buildings), Weather-adj. naive"
+6398,building,21.94163665351569,41.49783207969403,True,ETS
+6399,building,21.80774088031729,37.87312100606297,True,"ETS, Seasonal mean (multi-year)"
+6400,building,25.776088735314453,26.40199535781172,True,"ETS, Model average, Pooled ML (all buildings)"
+6402,building,21.794142705637604,24.729778342669388,True,"ETS, Pooled ML (all buildings), Seasonal mean (multi-year)"
+6404,building,31.428004793495578,21.013107287379313,False,"ETS, ML lag-features, Pooled ML (all buildings), Seasonal naive"
+6405,building,17.99718264866829,19.11739932311622,True,"Model average, Seasonal mean (multi-year)"
+6406,building,22.27849909169884,20.966523620339938,False,"ETS, ML lag-features, Model average, Seasonal mean (multi-year)"
+6407,building,17.24083102241984,17.46750378814004,True,"Seasonal mean (multi-year), Weather-adj. naive"
+6408,building,17.283067831408324,23.3734442319862,True,Seasonal mean (multi-year)
+6409,building,14.347277847403111,19.299867168163647,True,Seasonal mean (multi-year)
+6410,building,12.951639302926365,12.740290396976443,False,"ETS, Seasonal mean (multi-year)"
+6411,building,10.627578872104456,8.498578276666112,False,"ETS, Model average, Seasonal naive"
+6412,building,16.524548789395432,14.166159474038805,False,"ETS, Seasonal mean (multi-year), Seasonal naive"
+6414,building,49.848896302545754,32.00736474994359,False,"ETS, Model average, Seasonal mean (multi-year)"
+6415,building,32.13144054399082,31.816769102874602,False,"ETS, Model average"
+6416,building,16.485979798872005,19.585972470894617,True,Seasonal mean (multi-year)
+6417,building,15.514047222105177,11.547077740111995,False,"ETS, Seasonal mean (multi-year), Seasonal naive"
+6418,building,19.757178552264136,17.564493986352005,False,"Seasonal mean (multi-year), Seasonal naive, Weather-adj. naive"
+6419,building,13.97235181372039,14.906245358403927,True,"Pooled ML (all buildings), Seasonal mean (multi-year)"
+6420,building,20.47700943220927,24.2278949410058,True,Seasonal mean (multi-year)
+6421,building,34.892098745527726,28.287523235426942,False,"ETS, Seasonal naive"
+6422,building,21.19478539057691,35.90639497109228,True,Seasonal mean (multi-year)
+6423,building,12.09284540779584,10.75049020577695,False,"ETS, ML lag-features, Seasonal naive"
+6424,building,14.006123338924006,32.03381077559469,True,ETS
+6425,building,24.433389571157537,24.17771977522136,False,"Seasonal mean (multi-year), Seasonal naive"
+6426,building,15.080033309768778,25.137305371716966,True,Model average
+6429,building,14.884693508782155,21.27029575584767,True,"ETS, Seasonal mean (multi-year)"
+6431,building,21.21483862628472,20.95192823579174,False,"Seasonal mean (multi-year), Weather-adj. naive"
+6432,building,17.805443235282223,19.764609099025915,True,"ETS, Seasonal mean (multi-year)"
+6433,building,20.079537896996573,19.735457030287037,False,"ETS, Seasonal naive"
+6434,building,19.786517179126335,17.717616947224517,False,"ETS, Seasonal naive"
+6436,building,6.430556931159306,6.322447320535401,False,"ML lag-features, Model average"
+6437,building,26.73628249310279,24.73699195137839,False,"ETS, Seasonal naive"
+6438,building,21.40867321864299,20.97070872222549,False,"Pooled ML (all buildings), Seasonal mean (multi-year)"
+6439,building,19.959390324044282,17.226773279840867,False,"ML lag-features, Model average, Seasonal naive"
+6440,building,26.42104403658082,18.61850092604938,False,"ETS, Seasonal naive, Weather-adj. naive"
+6441,building,15.053747723920058,18.087683851283685,True,Seasonal mean (multi-year)
+6442,building,5.214328623406664,5.214328623406664,False,Seasonal naive
+6443,building,17.502489151227415,18.714296004794353,True,"Model average, Seasonal mean (multi-year), Weather-adj. naive"
+6444,building,20.64021219467776,18.46985763384993,False,"Seasonal naive, Weather-adj. naive"
+6445,building,24.570690005624428,23.95977099773669,False,"Model average, Seasonal naive"
+Kdg,category,15.196113716747089,15.639326975169684,True,"Prophet, SARIMAX-Fourier"
+Nsh,category,7.07386133664179,9.486976763358253,True,SARIMAX-Fourier
+Off,category,10.44539395484154,9.892905768987035,False,"ML lag-features, Model average, SARIMAX-Fourier"
+Sch,category,13.968296658808493,15.434688081456496,True,"Model average, SARIMAX-Fourier"
+TOTAL,category,11.974312175614712,12.76358048295408,True,"Model average, SARIMAX-Fourier"
