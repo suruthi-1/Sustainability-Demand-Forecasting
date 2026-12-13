@@ -145,7 +145,7 @@ The project does not present the dataset as Mumbai facility data or claim that u
 Sustainability-Demand-Forecasting/
 │
 ├── energy_forecast_app.py
-├── forecasting_notebook.ipynb
+├── Sustainability_Demand_Forecasting.docx
 ├── requirements.txt
 ├── README.md
 ├── LICENSE
